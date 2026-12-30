@@ -32,7 +32,7 @@ I work at the intersection of **technical SEO**, **multilingual content systems*
     <td width="50%" valign="top">
       <a href="https://github.com/MoeinEMB/iran-student-loan-index"><strong>iran-student-loan-index</strong></a>
       <br/>
-      <sub>Open-data tracker &amp; 182-month official dataset (1390–1405 SH / 2011–2026) measuring real CPI-adjusted and USD purchasing power of Iran's student loans.</sub>
+      <sub>Open-data tracker &amp; 278-month official dataset (1382–1405 SH / 2003–2026) measuring real CPI-adjusted and USD purchasing power of Iran's student loans.</sub>
       <br/><br/>
       <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
       <img src="https://img.shields.io/badge/Lightweight_Charts-0f172a?style=flat-square" alt="Lightweight Charts" />
